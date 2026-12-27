@@ -31,11 +31,11 @@ No API key is needed.
 
 ## Tools
 
-The server advertises 20 tools: `ping`, `list_workspaces`, `list_warm_leads`, `get_best_of_run`, `get_warm_lead_detail`, `export_leads`, `list_hiring_leads`, `preview_source`, `add_source`, `set_source_schedule`, `set_daily_budget`, `run_source_once`, `cancel_source_run`, `remove_source`, `find_email`, `create_campaign_with_messages`, `draft_message`, `add_hiring_lead_person`, `list_templates` and `save_template`.
+The server advertises 26 tools: `ping`, `list_workspaces`, `list_warm_leads`, `get_best_of_run`, `get_warm_lead_detail`, `export_leads`, `list_hiring_leads`, `preview_source`, `add_source`, `set_source_schedule`, `set_daily_budget`, `run_source_once`, `cancel_source_run`, `remove_source`, `find_email`, `create_campaign_with_messages`, `draft_message`, `list_campaigns`, `get_campaign_messages`, `replace_campaign_messages`, `check_campaign_launch`, `launch_campaign`, `pause_linkedin_sender`, `add_hiring_lead_person`, `list_templates` and `save_template`.
 
 With several workspaces connected, name the one you mean in your question. Every answer names its workspace.
 
-Reading leads is free, and so is saving the messages Cursor writes for you. Paid tools use the credits of the workspace they run in and report the credits charged in every response.
+Reading leads is free, and so is saving the messages Cursor writes for you. Each person also gets a follow-up and a closing, unless you leave them out. Cursor can also launch a saved campaign from your LinkedIn account: you are asked first, every time. Paid tools use the credits of the workspace they run in and report the credits charged in every response.
 
 ## Requirements
 
